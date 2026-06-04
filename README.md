@@ -65,6 +65,7 @@ The dataset contains smartphone accelerometer and gyroscope readings collected f
 * Total Samples: ~10,299
 
 The UCI-HAR dataset is already segmented and preprocessed, making it suitable for direct model training and evaluation.
+Dataset Link: https://www.kaggle.com/datasets/drsaeedmohsen/ucihar-dataset
 
 ---
 
